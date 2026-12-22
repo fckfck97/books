@@ -20,7 +20,7 @@ django-ckeditor = "==6.7.1"
 psycopg2-binary = "==2.9.9"
 python-slugify = "==6.1.2"
 django-import-export = "==3.3.0"
-django-guardian = "==2.4.0"
+django-guardian = "==3.5.3"
 django-unfold = "==0.21.1"
 django-ckeditor-5 = "==0.2.12"
 
